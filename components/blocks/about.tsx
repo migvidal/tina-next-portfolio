@@ -92,7 +92,7 @@ export const About = ({ data }: { data: PageBlocksAbout }) => {
         </div>
         <div data-tina-field={tinaField(data, "body")}>
           <TinaMarkdown
-            content={data.body ?? ""}
+            content={data.body}
           />
         </div>
       </Container>
