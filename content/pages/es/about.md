@@ -1,7 +1,7 @@
 ---
 title: About
 blocks:
-  - title: Sobre mi
+  - title: Sobre mí
     pfp:
       src: /uploads/profile_picture.jpeg
       shape: rounded
@@ -28,7 +28,7 @@ blocks:
 
       Además de traductora freelance, he trabajado en plantilla como especialista de QA lingüístico para empresas como EA y Deluxe. También he colaborado en festivales de cine como técnico de subtitulado.
 
-      # ¿Por qué elegirme a mi?
+      # ¿Por qué elegirme a mí?
 
       > Pero Alba, el ChatGPT o mi primo que vive en Londres y sabe inglés me pueden hacer la traducción gratis. ¿Para qué quiero a una profesional?
 
